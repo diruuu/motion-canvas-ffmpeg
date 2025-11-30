@@ -1,6 +1,6 @@
 {
-  "name": "@diruuu/ffmpeg",
-  "version": "3.19.0",
+  "name": "@motion-canvas/ffmpeg",
+  "version": "3.18.1",
   "description": "An FFmpeg video exporter for Motion Canvas",
   "main": "lib/server/index.js",
   "author": "motion-canvas",
