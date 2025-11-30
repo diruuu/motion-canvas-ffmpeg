@@ -1,6 +1,6 @@
 {
   "name": "@motion-canvas/ffmpeg",
-  "version": "3.18.1",
+  "version": "3.18.2",
   "description": "An FFmpeg video exporter for Motion Canvas",
   "main": "lib/server/index.js",
   "author": "motion-canvas",
@@ -22,7 +22,8 @@
     "lib"
   ],
   "devDependencies": {
-    "@types/fluent-ffmpeg": "^2.1.21"
+    "@types/fluent-ffmpeg": "^2.1.21",
+    "typescript": "^5.9.3"
   },
   "dependencies": {
     "@motion-canvas/core": "^3.18.0-alpha.0",
